@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>CV</h1>
+
+            <!-- 👇 SIIN tuleb nimi JSON-ist -->
+            <h2>
+                <%= profile.eesnimi %> <%= profile.perekonnanimi %>
+            </h2>
+
+          
+
+            <!-- 👇 SIIN vanus -->
+            <p>Vanus: <%= profile.vanus %></p>
+
+            <p class="amet">Tulevane Web developer</p>
+            
+            <div class="image-container">
+                <div class="cv-image">
+                    <img src="/images/1.jpg" alt="kurg">
+                </div>
+
+                <div class="image-actions">
+                    <ul class="image-actions-icons">
+                        <li><i class="fas fa-heart"></i></li>
+                        <li><i class="fa-solid fa-print"></i></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <section class="main">
+            <div class="tutvustus">
+                <h2 class="main title">Tutvustus</h2>
+                <p class="tutvustus-text">
+                    Lorem ipsum dolor sit amet...
+                </p>
+            </div>
+
+            <div class="career">
+                <h2 class="main-title">Career</h2>
+                <ul class="career-list">
+                    <li>career 1</li>
+                    <li>career 2</li>
+                    <li>career 3</li>
+                </ul>
+            </div>
+
+            <div class="täiendused">
+                <h2 class="main-title">Täiendused</h2>
+                <ol class="täiendused-list">
+                    <li>
+                        <h3>Kvalifikatsioon</h3>
+                        <p>...</p>
+                    </li>
+                    <li>
+                        <h3>Lisakompetents</h3>
+                        <p>...</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <footer>
+            <div class="contact-links">
+                <ul class="contact-links-list">
+                    <li><a href="#">Telefon</a></li>
+
+                    <!-- 👇 SIIN email JSON-ist -->
+                    <li><a href="mailto:<%= profile.email %>"><%= profile.email %></a></li>
+
+                    <li><a href="#">Konidentsiaalsus info</a></li>
+                </ul>
+            </div>
+
+            <div class="copyright">
+                <span>2026 &#169;</span>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="/app.js"></script>
+
+</body>
+</html>

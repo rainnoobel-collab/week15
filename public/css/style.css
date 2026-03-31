@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+
+    --primary-color: #333333;
+    --primary-light: #fff4e6;
+    --muted-grey: #D8CECE;
+    --contact-red: #FF050A;
+    --heading-font: "Playfair Display", serif;
+    --body-font: "Roboto", sans-serif;
+    --link-font: "Quicksand", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+body {
+    background-color: var(--primary-light);
+    font-family: var(--body-font);
+    color: var(--primary-color);
+}
+
+.container {
+    width: 60%;
+    margin: 0 auto;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(5, auto);
+}
+
+header {
+    font-family: var(--heading-font);
+    font-weight: 900;
+    font-size: 2.6rem;
+}
+
+.image-container {
+    width: 100%;
+    height: auto;
+}
+
+.cv-image {
+    width: 100%;
+    height: auto;
+}
+
+.cv-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: 50% 45%;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.image-actions {
+    text-align: right;
+}
+
+.image-actions-icons {
+    list-style: none;
+}
+
+.image-actions-icons li {
+    display: inline-block;
+    margin: 1.2rem 2rem;
+}
+
+.image-actions-icons li i {
+    color: var(--muted-grey);
+    font-size: 2.2rem;
+}
+
+.main {
+    width: 100%;
+    height: auto;
+}
+
+.main-title {
+    font-size: 1.8rem;
+    margin: 1.2rem auto;
+}
+
+.tutvustus h2 {
+    margin: 2rem auto;
+}
+
+.tutvustus p {
+    line-height: 1.5rem;
+}
+
+.career-title {
+    font-size: 1.5rem;
+    margin: 1.2rem;
+
+}
+
+.career-list {
+    list-style: none;
+    margin: 2rem;
+}
+
+.career-list li {
+    font-size: 1.2rem;
+    margin: 2rem auto;
+}
+
+.täiendused {
+    width: 100%;
+    margin: 2rem 0;
+}
+
+.täiendused-list {
+    list-style: none;
+}
+
+.täiendused-list-element-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 1.1rem auto;
+}
+
+.täiendused-list-element-text {
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.reviews {
+    width: 100%;
+    height: auto;
+}
+
+.reviews form {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, auto);
+    margin: 3rem 0;
+}
+
+.reviews .review-box {
+    width: 100%;
+    grid-column: 1/3;
+    margin: 2rem 0;
+}
+
+textarea {
+    width: 100%;
+    height: 200px;
+}
+
+.reviews-stars {
+    display: grid;
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+
+.reviews-stars .rating-stars {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(5, 1fr);
+    justify-items: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.reviews-stars .rating-stars li {
+    font-size: 3rem;
+    color: var(--muted-grey);
+}
+
+.reviews-btn-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    grid-column: 2/3;
+    grid-row: 2/3;
+    align-items: center;
+    justify-items: center;
+}
+
+.reviews-btn-container button {
+    display: block;
+    width: 100%;
+    height: 80px;
+    background-color: var(--muted-grey);
+    color: var(--primary-light);
+    font-size: 2rem;
+    font-family: var(--link-font);
+}
+
+.contact-links, .copyright {
+    width: 100%;
+    margin: 3rem 0;
+    text-align: center;
+}
+
+.contact-links-list {
+    width: 50%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    list-style: none;
+    margin: 0 auto;
+}
+
+.contact-links-list li a {
+    text-decoration: none;
+    color: var(--muted-grey);
+    font-family: var(--link-font);
+    font-size: 1.5rem;
+}
+
+@media (max-width: 480px){
+    .container {
+        width: 100%;
+        padding: 1rem;
+    }
+}
+
+.image-actions {
+    text-align: center;
+}
+
+.reviews form {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, auto);
+}
+
+.review-box {
+    grid-column: 1/2;
+}
+
+.reviews-btn-container {
+    grid-column: 1/2;
+    grid-row: 3/4;
+    padding: 2rem;
+
+}
+
+.contact-links-list {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, 1.5fr);
+    gap: 1rem;
+}
+
+hr {
+    width: 300px;
+    height: 4px;
+    border: none;
+    border-top: 4px solid var(--muted-grey);
+    border-radius: 10px;
+    margin: 2rem auto;
+}
